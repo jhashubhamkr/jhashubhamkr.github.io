@@ -4,170 +4,148 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Shubham Jha</title>
+    <title>Shubham Jha | Web Developer</title>
+    <meta name="description" content="Shubham Jha — web developer working across frontend, backend, and thoughtful digital experiences. Explore my skills, education, and selected projects." />
+    <meta name="theme-color" content="#d6d0c1" />
 
     <!-- Google fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=PT+Mono&family=Roboto+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Roboto+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
     
     <!-- Stylesheets -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/purecss@3.0.0/build/pure-min.css" integrity="sha384-X38yfunGUhNzHpBaEBsWLO+A0HDYOQi8ufWDkZ0k9e0eXz/tH3II7uKZ9msv++Ls" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/purecss@3.0.0/build/grids-responsive-min.css">
     <link rel="stylesheet" href="./css/style.css" />
 
-    <script src="https://kit.fontawesome.com/b17edf4091.js" crossorigin="anonymous"></script>
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollify/1.0.19/jquery.scrollify.min.js"></script>
   </head>
   <body>
-    <!-- <div id="cursor-position-overlay"></div> -->
-    <nav>
-      <div class="arrow up-arrow disabled" data-scroll="">
-        <i class="fa-solid fa-arrow-up"></i>
-      </div>
-      <div class="hero">
-        <p onclick="jumpTo('home');">SHUBHAM JHA</p>
-      </div>
-      <div class="action-item">
-        <button class="retro" onclick="jumpTo('contact');">Get in touch</button>
-      </div>
+    <a class="skip-link" href="#mainContainer">Skip to content</a>
+    <nav class="topbar" aria-label="Main controls">
+      <button class="arrow up-arrow" type="button" aria-label="Previous section" disabled>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7" /></svg>
+      </button>
+      <a class="hero" href="#home" aria-label="Shubham Jha — Home">SHUBHAM JHA</a>
+      <div class="action-item"><a class="retro" href="#contact">Get in touch</a></div>
     </nav>
-    <aside class="left">
-      <div class="arrow down-arrow" data-scroll="about">
-        <i class="fa-solid fa-arrow-down"></i>
-      </div>
+    <aside class="left" aria-label="Section controls">
+      <button class="arrow down-arrow" type="button" aria-label="Next section">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7" /></svg>
+      </button>
     </aside>
-    <aside class="right">
-      <div class="menu-container">
+    <aside class="right" aria-label="Portfolio navigation">
+      <nav class="menu-container" aria-label="Sections">
         <ul class="menu">
-          <li class="menu-item active" id="home" data-section="home">Home -</li>
-          <li class="menu-item" id="about" data-section="about">About me -</li>
-          <li class="menu-item" id="education" data-section="education">Education -</li>
-          <li class="menu-item" id="projects" data-section="projects">Projects -</li>
-          <li class="menu-item" id="contact" data-section="contact">Contact -</li>
+          <li><a class="menu-item active" href="#home" data-section="home" aria-current="location">Home<span aria-hidden="true"> -</span></a></li>
+          <li><a class="menu-item" href="#about" data-section="about">About<span aria-hidden="true"> -</span></a></li>
+          <li><a class="menu-item" href="#education" data-section="education">Education<span aria-hidden="true"> -</span></a></li>
+          <li><a class="menu-item" href="#projects" data-section="projects">Projects<span aria-hidden="true"> -</span></a></li>
+          <li><a class="menu-item" href="#contact" data-section="contact">Contact<span aria-hidden="true"> -</span></a></li>
         </ul>
-      </div>
-      <div class="links">
-        <div class="link">
-          <a href="https://github.com/jhashubhamkr" target="_blank">
-            <i class="fa-brands fa-github"></i>
-          </a>
-        </div>
-        <div class="link">
-          <a href="https://codepen.io/jhashubhamkr" target="_blank">
-            <i class="fa-brands fa-codepen"></i>
-          </a>
-        </div>
-        <div class="link">
-          <a href="https://www.linkedin.com/in/jhashubhamkr/" target="_blank">
-            <i class="fa-brands fa-linkedin"></i>
-          </a>
-        </div>
+      </nav>
+      <div class="links" aria-label="Social profiles">
+        <a href="https://github.com/jhashubhamkr" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.86c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03A9.58 9.58 0 0 1 12 6.82c.85 0 1.71.12 2.51.34 1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" /></svg></a>
+        <a href="https://codepen.io/jhashubhamkr" target="_blank" rel="noopener noreferrer" aria-label="CodePen"><svg viewBox="0 0 24 24" aria-hidden="true" class="stroke-icon"><path d="m12 2 10 7v6l-10 7-10-7V9Zm0 0v7m0 6v7M2 9l10 6 10-6M2 15l10-6 10 6" /></svg></a>
+        <a href="https://www.linkedin.com/in/jhashubhamkr/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><span class="linkedin-icon" aria-hidden="true">in</span></a>
       </div>
     </aside>
-    <main id="mainContainer">
-      <section class="page-section home pure-g scroll-in">
-        <div class="pure-u-1 pure-u-md-1 pure-u-lg-16-24">
-          <h5 class="heading-top">Hi, I am a</h5>
-          <div class="heading">
+    <main id="mainContainer" tabindex="-1">
+      <section id="home" class="page-section home pure-g scroll-in" aria-labelledby="home-heading">
+        <div class="home-copy">
+          <p class="heading-top">Hi, I am a</p>
+          <h1 class="heading" id="home-heading">
             <span>
               Web
             </span>
             <span>
               Developer
             </span>
-          </div>
+          </h1>
           <div class="description">
             <p>
               Driven by my deep passion for <strong>design</strong> and <strong>coding</strong>, I thoroughly enjoy the process of transforming complex designs into <strong>captivating</strong>, <strong>user-friendly</strong> websites.
             </p>
           </div>
           <div class="action-buttons">
-            <button class="retro" onclick="jumpTo('projects');">Check my latest work</button>
-            <button class="underline" onclick="jumpTo('about');">MORE ABOUT ME</button>
+            <a class="retro" href="#projects">Check my latest work</a>
+            <a class="underline" href="#about">MORE ABOUT ME</a>
           </div>
         </div>
-        <div class="pure-u-1 pure-u-md-1 pure-u-lg-8-24">
+        <div class="home-portrait">
           <div class="image-bordered">
-            <img src="./images/portfolio_image.jpg" alt="Shubham Jha">
+            <img src="./images/portfolio_image.jpg" alt="Shubham Jha" fetchpriority="high">
           </div>
         </div>
       </section>
-      <section class="page-section about pure-g">
+      <section id="about" class="page-section about pure-g" aria-labelledby="about-heading">
         <div class="pure-u-1 pure-u-md-1">
-          <h5 class="heading-top">About me</h5>
-          <div class="heading">
+          <p class="heading-top">About me</p>
+          <h2 class="heading" id="about-heading">
             <span>
               Passionate
             </span>
             <span>
               & Result-Driven
             </span>
-          </div>
+          </h2>
           <div class="about-container pure-g">
-            <div class="pure-u-1 pure-u-md-1 pure-u-lg-5-12">
-              <h5 class="heading-top">Summary</h5>
+            <div class="summary">
+              <h3 class="heading-top">Summary</h3>
               <p>Experienced Web Developer with a demonstrated history of working in the technology and services industry. Skilled in HTML, CSS, JavaScript/jQuery, PHP/Laravel, Java/SpringBoot, MySQL, and Firebase. Strong engineering professional with a Master of Computer Applications from Jain University, Bangalore.
-              </p>
-              <p class="version-2" style="display:none;">
-                Passionate and versatile web developer with expertise in HTML, CSS, JavaScript/jQuery, PHP/Laravel, Java/SpringBoot, and MySQL. Skilled in developing full-stack websites, REST APIs, utilising Git, and agile development. MCA (Master of Computer Application) graduate from Jain University Bangalore with strong academic performance. Experienced with Bootstrap, Amazon S3, Amazon EC2, Firebase, Pusher, Mantis, JIRA, and various other tools and technologies. Committed to delivering high-quality work, creating engaging user experiences, and staying updated with industry trends. A collaborative team player dedicated to excellence in web development. 
               </p>
               <!-- <button class="underline" data-open-modal data-target="resume-modal">My Latest Resume</button> -->
             </div>
-            <div class="pure-u-1 pure-u-md-1 pure-u-lg-7-12">
+            <div class="skills-panel">
               <div class="skills-heading">
-                <h5 class="heading-top">Skills</h5>
-                <button class="underline" data-open-modal data-target="skills-modal">More</button>
+                <h3 class="heading-top" id="skills-heading">Skills</h3>
+                <button class="underline" data-open-modal data-target="skills-modal" type="button" aria-haspopup="dialog" aria-controls="skills-modal">More skills</button>
               </div>
-              <table class="skills-table">
+              <table class="skills-table" aria-label="Experience by skill, in years">
                 <tbody>
                   <tr>
-                    <th>Core Frontend</th>
+                    <th scope="row">Core Frontend</th>
                     <td>
-                      <div class="exp-bar width-90"></div>
+                      <div class="exp-bar width-90" aria-hidden="true"></div><span class="visually-hidden">4.5 years</span>
                     </td>
                   </tr>
                   <tr>
-                    <th>PHP & Laravel</th>
+                    <th scope="row">PHP & Laravel</th>
                     <td>
-                      <div class="exp-bar width-80"></div>
+                      <div class="exp-bar width-80" aria-hidden="true"></div><span class="visually-hidden">4 years</span>
                     </td>
                   </tr>
                   <tr>
-                    <th>Databases</th>
+                    <th scope="row">Databases</th>
                     <td>
-                      <div class="exp-bar width-70"></div>
+                      <div class="exp-bar width-70" aria-hidden="true"></div><span class="visually-hidden">3.5 years</span>
                     </td>
                   </tr>
                   <tr>
-                    <th>Git</th>
+                    <th scope="row">Git</th>
                     <td>
-                      <div class="exp-bar width-70"></div>
+                      <div class="exp-bar width-70" aria-hidden="true"></div><span class="visually-hidden">3.5 years</span>
                     </td>
                   </tr>
                   <tr>
-                    <th>REST APIs</th>
+                    <th scope="row">REST APIs</th>
                     <td>
-                      <div class="exp-bar width-60"></div>
+                      <div class="exp-bar width-60" aria-hidden="true"></div><span class="visually-hidden">3 years</span>
                     </td>
                   </tr>
                   <tr>
-                    <th>Java & SpringBoot</th>
+                    <th scope="row">Java & SpringBoot</th>
                     <td>
-                      <div class="exp-bar width-50"></div>
+                      <div class="exp-bar width-50" aria-hidden="true"></div><span class="visually-hidden">2.5 years</span>
                     </td>
                   </tr>
                   <tr>
-                    <th>Vue JS</th>
+                    <th scope="row">Vue JS</th>
                     <td>
-                      <div class="exp-bar width-10"></div>
+                      <div class="exp-bar width-10" aria-hidden="true"></div><span class="visually-hidden">0.5 years</span>
                     </td>
                   </tr>
                   <tr class="scale-container">
-                    <th>(years)</th>
+                    <th scope="row">(years)</th>
                     <td>
-                      <div class="scale">
+                      <div class="scale" aria-hidden="true">
                         <span class="scale-unit scale-0">0</span>
                         <span class="scale-unit scale-1">1</span>
                         <span class="scale-unit scale-2">2</span>
@@ -183,19 +161,17 @@
           </div>
         </div>
       </section>
-      <section class="page-section education">
+      <section id="education" class="page-section education" aria-labelledby="education-heading">
         <div class="pure-u-1 pure-u-md-1">
-          <h5 class="heading-top">My</h5>
-          <div class="heading">
-            <span>
-            </span>
+          <p class="heading-top">My</p>
+          <h2 class="heading" id="education-heading">
             <span>
               Education
             </span>
-          </div>
-          <div class="image-cards-container">
+          </h2>
+          <div class="image-cards-container" tabindex="0" role="region" aria-label="education gallery">
             <div class="image-card">
-              <img src="./images/jain_university_bangalore.jpg" alt="Jain University, Bangalore">
+              <img src="./images/jain_university_bangalore.jpg" alt="Jain University, Bangalore" loading="lazy" decoding="async">
               <div class="details">
                 <div class="heading">
                   MCA - 2021
@@ -206,7 +182,7 @@
               </div>
             </div>
             <div class="image-card">
-              <img src="./images/amity_university_ranchi.jpg" alt="Amity University, Ranchi">
+              <img src="./images/amity_university_ranchi.jpg" alt="Amity University, Ranchi" loading="lazy" decoding="async">
               <div class="details">
                 <div class="heading">
                   BCA - 2019
@@ -217,7 +193,7 @@
               </div>
             </div>
             <div class="image-card last">
-              <img src="./images/oxford_public_school_ranchi.jpg" alt="Oxford Public School, Ranchi">
+              <img src="./images/oxford_public_school_ranchi.jpg" alt="Oxford Public School, Ranchi" loading="lazy" decoding="async">
               <div class="details">
                 <div class="heading">
                   12th Std - 2016
@@ -227,31 +203,24 @@
                 </div>
               </div>
             </div>
-            <div class="left-overlay"></div>
-            <div class="right-overlay"></div>
           </div>
           <div class="image-cards-buttons">
-            <button class="retro previous-btn">Previous</button>
-            <button class="retro next-btn">Next</button>
+            <button class="retro previous-btn" type="button">Previous</button>
+            <button class="retro next-btn" type="button">Next</button>
           </div>
         </div>
       </section>
-      <section class="page-section projects">
+      <section id="projects" class="page-section projects" aria-labelledby="projects-heading">
         <div class="pure-u-1 pure-u-md-1">
-          <h5 class="heading-top">My</h5>
-          <div class="heading">
-            <span>
-            </span>
+          <p class="heading-top">My</p>
+          <h2 class="heading" id="projects-heading">
             <span>
               Projects
             </span>
-          </div>
-          <div class="image-cards-container">
-            <div class="image-card" data-open-modal data-target="usbank-modal">
-              <div class="external-link">
-                <i class="fa-solid fa-magnifying-glass"></i>
-              </div>
-              <img src="./images/US_bank_corp.jpg" alt="US Bank">
+          </h2>
+          <div class="image-cards-container" tabindex="0" role="region" aria-label="projects gallery">
+            <div class="image-card">
+              <img src="./images/US_bank_corp.jpg" alt="US Bank" loading="lazy" decoding="async">
               <div class="details">
                 <div class="heading">
                   US Bank via TCS
@@ -262,11 +231,8 @@
                 </div>
               </div>
             </div>
-            <div class="image-card" data-open-modal data-target="atg-modal">
-              <div class="external-link">
-                <i class="fa-solid fa-magnifying-glass"></i>
-              </div>
-              <img src="./images/across_the_globe_1.png" alt="Across The Globe">
+            <div class="image-card">
+              <img src="./images/across_the_globe_1.png" alt="Across The Globe" loading="lazy" decoding="async">
               <div class="details">
                 <div class="heading">
                   Across The Globe
@@ -276,11 +242,8 @@
                 </div>
               </div>
             </div>
-            <div class="image-card" data-open-modal data-target="probooking-modal">
-              <div class="external-link">
-                <i class="fa-solid fa-magnifying-glass"></i>
-              </div>
-              <img src="./images/probooking.png" alt="Probooking">
+            <div class="image-card">
+              <img src="./images/probooking.png" alt="Probooking" loading="lazy" decoding="async">
               <div class="details">
                 <div class="heading">
                   Probooking
@@ -291,7 +254,7 @@
               </div>
             </div>
             <div class="image-card">
-              <img src="./images/invoice_crowd.png" alt="Invoice Crowd">
+              <img src="./images/invoice_crowd.png" alt="Invoice Crowd" loading="lazy" decoding="async">
               <div class="details">
                 <div class="heading">
                   Invoice Crowd
@@ -302,7 +265,7 @@
               </div>
             </div>
             <div class="image-card">
-              <img src="./images/MLM_network_marketing.jpg" alt="Multi Level Marketing">
+              <img src="./images/MLM_network_marketing.jpg" alt="Multi Level Marketing" loading="lazy" decoding="async">
               <div class="details">
                 <div class="heading">
                   NufozSys
@@ -313,7 +276,7 @@
               </div>
             </div>
             <div class="image-card last">
-              <img src="./images/fit_yug.jpg" alt="FitYug">
+              <img src="./images/fit_yug.jpg" alt="FitYug" loading="lazy" decoding="async">
               <div class="details">
                 <div class="heading">
                   FitYug
@@ -323,66 +286,66 @@
                 </div>
               </div>
             </div>
-            <div class="left-overlay"></div>
-            <div class="right-overlay"></div>
           </div>
           <div class="image-cards-buttons">
-            <button class="retro previous-btn">Previous</button>
-            <button class="retro next-btn">Next</button>
+            <button class="retro previous-btn" type="button">Previous</button>
+            <button class="retro next-btn" type="button">Next</button>
           </div>
         </div>
       </section>
-      <section class="page-section contact">
+      <section id="contact" class="page-section contact" aria-labelledby="contact-heading">
         <div class="pure-u-1 pure-u-md-1">
-          <!-- <h5 class="heading-top"></h5> -->
-          <div class="heading">
+          <!-- <p class="heading-top"></p> -->
+          <h2 class="heading" id="contact-heading">
             <span>
               Get
             </span>
             <span>
               In Touch
             </span>
-          </div>
+          </h2>
           <div class="section-content pure-g">
             <div class="contact-me pure-u-1 pure-u-md-1 pure-u-lg-8-24">
               <div class="contact-type">
-                <h2>Linkedin</h2>
+                <h3>LinkedIn</h3>
                 <p>
                   <a class="underline" href="https://www.linkedin.com/in/jhashubhamkr/">@jhashubhamkr</a>
                 </p>
-                <h2>Instagram</h2>
+                <h3>Instagram</h3>
                 <p>
                   <a class="underline" href="https://www.instagram.com/jhashubhamkr/">@jhashubhamkr</a>
                 </p>
-                <h2>E-mail</h2>
+                <h3>E-mail</h3>
                 <p>
                   <a class="underline" href="mailto:sj.html@gmail.com">sj.html@gmail.com</a>
                 </p>
+                <div class="contact-socials" aria-label="More social profiles">
+                  <a class="underline" href="https://github.com/jhashubhamkr" target="_blank" rel="noopener noreferrer">GitHub</a>
+                  <a class="underline" href="https://codepen.io/jhashubhamkr" target="_blank" rel="noopener noreferrer">CodePen</a>
+                </div>
               </div>
             </div>
-            <div class="map-container pure-u-1 pure-u-md-1 pure-u-lg-16-24" style="margin-top: 20px;">
-              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15552.30658550104!2d77.70945109727882!3d12.966947196721668!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae12249ff57c31%3A0x92efc280e0ea956a!2sBrookefield%2C%20Bengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1687851276831!5m2!1sen!2sin&poi=off&iwloc=nolabel" width="700" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <div class="map-container pure-u-1 pure-u-md-1 pure-u-lg-16-24" >
+              <iframe title="Map of Brookefield, Bengaluru" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15552.30658550104!2d77.70945109727882!3d12.966947196721668!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae12249ff57c31%3A0x92efc280e0ea956a!2sBrookefield%2C%20Bengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1687851276831!5m2!1sen!2sin&poi=off&iwloc=nolabel" width="700" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
             </div>
           </div>
         </div>
       </section>
     </main>
-    <div class="retro-modal skills" id="skills-modal">
+    <dialog class="retro-modal skills" id="skills-modal" aria-labelledby="skills-window-title">
       <div class="retro-modal-titlebar">
-        <div class="retro-modal-title">Skills</div>
+        <div class="retro-modal-title" id="skills-window-title">Skills</div>
         <div class="retro-modal-buttons">
-          <!-- <button class="retro-modal-minimize">-</button> -->
-          <!-- <button class="retro-modal-maximize">+</button> -->
-          <button class="retro-modal-close" data-closes="skills-modal">x</button>
+          <button class="retro-modal-close" data-closes="skills-modal" type="button" aria-label="Close skills">×</button>
         </div>
       </div>
-      <div class="retro-modal-content">
+      <div class="retro-modal-content" tabindex="0">
         <div class="list-category">
           <ol>
             <li>
               <h4>
                 Programming/Scripting Languages:
-              </h5>
+              </h4>
               <ul>
                 <li>C/C++</li>
                 <li>Python</li>
@@ -395,7 +358,7 @@
             <li>
               <h4>
                 Backend/Frontend Frameworks:
-              </h5>
+              </h4>
               <ul>
                 <li>Laravel</li>
                 <li>SpringBoot</li>
@@ -408,7 +371,7 @@
             <li>
               <h4>
                 Databases:
-              </h5>
+              </h4>
               <ul>
                 <li>MySQL</li>
                 <li>Firebase</li>
@@ -417,7 +380,7 @@
             <li>
               <h4>
                 Other Tools & Tech:
-              </h5>
+              </h4>
               <ul>
                 <li>GIT</li>
                 <li>Amazon S3</li>
@@ -436,7 +399,7 @@
             <li>
               <h4>
                 Less Explored Interests:
-              </h5>
+              </h4>
               <ul>
                 <li>Logo Designing</li>
                 <li>Video Editing</li>
@@ -446,13 +409,14 @@
           </ol>
         </div>
       </div>
-    </div>
+    </dialog>
+
+    <!-- Kept inert for a future update. Project cards intentionally have no case-study actions. -->
+    <template id="case-studies">
     <div class="retro-modal case-study" id="usbank-modal">
       <div class="retro-modal-titlebar">
         <div class="retro-modal-title">Case Study: US Bank</div>
         <div class="retro-modal-buttons">
-          <!-- <button class="retro-modal-minimize">-</button> -->
-          <!-- <button class="retro-modal-maximize">+</button> -->
           <button class="retro-modal-close" data-closes="usbank-modal">x</button>
         </div>
       </div>
@@ -664,270 +628,7 @@
         </p>
       </div>
     </div>
-    <!-- <div class="retro-modal skills" id="resume-modal">
-      <div class="retro-modal-titlebar">
-        <div class="retro-modal-title">Skills</div>
-        <div class="retro-modal-buttons">
-          <button class="retro-modal-close" data-closes="resume-modal">x</button>
-        </div>
-      </div>
-      <div class="retro-modal-content">
-        <embed src="./resumes/Resume 2024.pdf" type="application/pdf" width="100%" height="1630px" toolbar="0" />
-      </div>
-    </div> -->
-    <!-- <div class="retro-loader-overlay loading">
-      <div class="message">LOADING</div>
-    </div> -->
-    <div class="retro-loader-overlay responsive-disclaimer">
-      <div class="message">Pardon the squeeze! My design dreams need a bit more room. Give me a stretch!</div>
-      <p class="disclaimer">Responsiveness is still being worked upon.</p>
-    </div>
+    </template>
+    <script src="./js/retro.js" defer></script>
   </body>
-  <script>
-    const items = ["home", "about", "education", "projects", "contact"];
-    var openModals = [];
-    const itemDistances = {};
-    var previousHeight = $(window).height();
-    var activeItem = 0;
-    var lastScroll = 0;
-    var isScrolling = false;
-
-    // Pagination script start
-    function calculateItemDistances() {
-      var containerHeight = $("#mainContainer").height();
-      items.forEach((item, i) => {
-        itemDistances[item] = containerHeight * i;
-      });
-    }
-    function getNextActive() {
-      if (activeItem == items.length - 1) {
-        return null;
-      }
-      return items[activeItem + 1];
-    }
-
-    function getPreviousActive() {
-      if (activeItem == 0) {
-        return null;
-      }
-      return items[activeItem - 1];
-    }
-
-    function getActiveName() {
-      return items[activeItem];
-    }
-
-    function updateActive() {
-      $(".menu-item.active").removeClass("active")
-      $(`.menu-item#${items[activeItem]}`).addClass("active");
-      $("#mainContainer section").removeClass("scroll-in");
-      $(`#mainContainer section.${items[activeItem]}`).addClass("scroll-in");
-      if (activeItem == 0) {
-        $(".arrow.up-arrow").addClass("disabled");
-      }else{
-        $(".arrow.up-arrow").removeClass("disabled");
-      }
-      if (activeItem == (items.length - 1)) {
-        $(".arrow.down-arrow").addClass("disabled");
-      }else{
-        $(".arrow.down-arrow").removeClass("disabled");
-      }
-    }
-
-    function scrollToElement(itemName) {
-      isScrolling = true;
-      $("#mainContainer").css("overflow", "hidden");
-      $("#mainContainer").scrollTop(itemDistances[itemName]);
-      lastScroll = itemDistances[itemName];
-      updateActive();
-      setTimeout(function () {
-        isScrolling = false;
-        $("#mainContainer").css("overflow", "auto");
-      }, 1000);
-    }
-
-    function scrollDir(dir) {
-      var currentActive = "";
-      if (!isScrolling) {
-        if (dir === "down") {
-          currentActive = getNextActive();
-          activeItem = activeItem + 1;
-        }else{
-          currentActive = getPreviousActive();
-          activeItem = activeItem - 1;
-        }
-        scrollToElement(currentActive);
-      }
-    }
-
-    function jumpTo(jumpToItem) {
-      if (!isScrolling || $(".menu-item#"+jumpToItem).hasClass('active')) {
-        jumpToItemIndex = items.findIndex(item => item == jumpToItem)
-        activeItem = jumpToItemIndex;
-        scrollToElement(jumpToItem);
-      }
-    }
-
-    $(".menu-item").click(function(){
-      if (!$(this).hasClass('active')) {
-        jumpTo($(this).data('section'));
-      }
-    })
-
-    $(".arrow").click(function(){
-      if (!$(this).hasClass('disabled')) {
-        if ($(this).hasClass('up-arrow')) {
-          scrollDir("up");
-        }else{
-          scrollDir("down");
-        }
-      }
-    })
-
-    function updateModalStack() {
-      openModals.forEach((element, i) => {
-        if (i == 0) {
-          $(`#${element}`).addClass("top");
-        } else {
-          $(`#${element}`).removeClass("top");
-        }
-        $(`#${element}`).css('z-index', 1000 - i);
-      });
-    }
-
-    $(window).on('resize', function() {
-      var currentHeight = $(window).height();
-      if (currentHeight !== previousHeight) {
-        calculateItemDistances();
-        scrollToElement(items[activeItem]);
-        previousHeight = currentHeight;
-      }
-    });
-
-    $(window).on('orientationchange', function() {
-      // console.log('Window orientation changed');
-    });
-
-    $(document).ready(function () {
-      setTimeout(() => {
-        $("div.retro-loader-overlay.loading").fadeOut(200);
-      }, 500);
-      calculateItemDistances()   
-      $("#mainContainer").scroll(function (event) {
-        var scrollTop = $(this).scrollTop();
-        if (lastScroll < scrollTop) {
-          scrollDir("down");
-        } else {
-          scrollDir("up");
-        }
-      });
-    });
-    function checkScreenSize() {
-      console.log("resize called", window.innerWidth, window.innerHeight);
-      if (window.innerWidth < 1400 || window.innerHeight < 700) {
-        $("div.retro-loader-overlay.responsive-disclaimer").css('display','flex');
-      } else {
-        $("div.retro-loader-overlay.responsive-disclaimer").css('display','none');
-      }
-    }
-    checkScreenSize();
-    window.addEventListener('resize', checkScreenSize);
-    // Pagination script end
-
-    // Cards pagination
-    $(document).ready(function() {
-      $('button.retro.previous-btn').click(function() {
-        var scrollContainer = $(this).parent().siblings('.image-cards-container');
-        var imageCard = $(this).parent().siblings('.image-cards-container').children('.image-card');
-        scrollContainer.animate({ scrollLeft: '-=' + (imageCard.width()) }, 0);
-      });
-
-      $('button.retro.next-btn').click(function() {
-        var scrollContainer = $(this).parent().siblings('.image-cards-container');
-        var imageCard = $(this).parent().siblings('.image-cards-container').children('.image-card');
-        scrollContainer.animate({ scrollLeft: '+=' + (imageCard.width()) }, 0);
-      });
-    });
-    // Cards Pagination end
-
-    // Model script start
-    $(document).ready(function() {
-      $(document).click(function(event) {
-        var clickedElement = $(event.target);
-        var isOpenModalButton = clickedElement.closest('[data-open-modal]').length > 0;
-        if (isOpenModalButton) {
-          var attributeValue = clickedElement.closest('[data-open-modal]').attr('data-target');
-          if (attributeValue) {
-            if (!$("#" + attributeValue).hasClass('show')) {
-              $("#" + attributeValue).addClass('show');
-              openModals.unshift(attributeValue);
-              updateModalStack()
-            }
-          }
-        }
-        var isModelClose = clickedElement.closest('.retro-modal-close').length > 0;
-        if (isModelClose) {
-          return;
-        }
-        var isModel = clickedElement.closest('.retro-modal').length > 0;
-        if (isModel) {
-          modalName = $(clickedElement.closest('.retro-modal')[0]).attr('id');
-          let index = openModals.indexOf(modalName);
-          if (index !== -1) {
-            openModals.splice(index, 1);
-            openModals.unshift(modalName);
-          }
-          updateModalStack()
-        }
-      });
-
-      $('.retro-modal-titlebar').mousedown(function(event) {
-        event.preventDefault(); // Prevent default text selection behavior
-        var modal = $(this).closest('.retro-modal');
-        var startPosX = event.clientX - modal.offset().left;
-        var startPosY = event.clientY - modal.offset().top;
-        $(document).mousemove(function(moveEvent) {
-          var newTop = moveEvent.clientY - startPosY
-          if (newTop >= 0 && newTop <= ($("body").height() + 44)) {
-            modal.css({
-              top: newTop,
-              left: moveEvent.clientX - startPosX
-            });
-          }else{
-            modal.css({
-              left: moveEvent.clientX - startPosX
-            });
-          }
-        });
-
-        $(document).mouseup(function() {
-          $(document).off('mousemove');
-          $(document).off('mouseup');
-        });
-      });
-
-      // Minimize button
-      $('.retro-modal-minimize').click(function() {
-        var modal = $(this).closest('.retro-modal');
-        modal.toggleClass('modal-minimized');
-      });
-
-      // Maximize button
-      $('.retro-modal-maximize').click(function() {
-        var modal = $(this).closest('.retro-modal');
-        modal.toggleClass('modal-maximized');
-      });
-
-      // Close button
-      $('.retro-modal-close').click(function(event) {
-        var clickedElement = $(event.target);
-        var attributeValue = clickedElement.attr('data-closes');
-        openModals = openModals.filter(item => item !== attributeValue);
-        var modal = $(this).closest('.retro-modal');
-        modal.removeClass('show');
-        updateModalStack()
-        // openModals.unshift(attributeValue);
-      });
-    });
-  </script>
 </html>
