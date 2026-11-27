@@ -11,6 +11,52 @@
   let activeIndex = 0;
   let scrollFrame = 0;
 
+  // Reuse the desktop social links as a compact, non-modal drawer below 1100px.
+  const sidebar = document.querySelector('aside.right');
+  const socialToggle = document.querySelector('.social-toggle');
+  const socialLinks = document.getElementById('social-links');
+  const compactNavigation = window.matchMedia('(max-width: 1100px)');
+
+  function setSocialOpen(open, restoreFocus = false) {
+    const expanded = compactNavigation.matches && open;
+    sidebar.classList.toggle('social-open', expanded);
+    socialToggle.setAttribute('aria-expanded', String(expanded));
+    socialToggle.setAttribute('aria-label', expanded ? 'Close social links' : 'Open social links');
+    socialLinks.inert = compactNavigation.matches && !expanded;
+    if (socialLinks.inert) socialLinks.setAttribute('aria-hidden', 'true');
+    else socialLinks.removeAttribute('aria-hidden');
+    if (restoreFocus && compactNavigation.matches) socialToggle.focus({ preventScroll: true });
+  }
+
+  socialToggle.addEventListener('click', event => {
+    const open = socialToggle.getAttribute('aria-expanded') !== 'true';
+    setSocialOpen(open);
+    if (open && event.detail === 0) socialLinks.querySelector('a').focus({ preventScroll: true });
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && sidebar.classList.contains('social-open')) {
+      event.preventDefault();
+      setSocialOpen(false, true);
+    }
+  });
+  document.addEventListener('pointerdown', event => {
+    if (!socialLinks.contains(event.target) && !socialToggle.contains(event.target)) setSocialOpen(false);
+  });
+  document.addEventListener('focusin', event => {
+    if (!socialLinks.contains(event.target) && !socialToggle.contains(event.target)) setSocialOpen(false);
+  });
+  socialLinks.addEventListener('click', event => {
+    if (event.target.closest('a')) setSocialOpen(false, true);
+  });
+  compactNavigation.addEventListener('change', () => {
+    const focusedLink = socialLinks.contains(document.activeElement);
+    const focusedToggle = document.activeElement === socialToggle;
+    setSocialOpen(false);
+    if (compactNavigation.matches && focusedLink) socialToggle.focus({ preventScroll: true });
+    else if (!compactNavigation.matches && focusedToggle) socialLinks.querySelector('a').focus({ preventScroll: true });
+  });
+  setSocialOpen(false);
+
   function setActive(index) {
     activeIndex = index;
     menu.forEach(link => {
