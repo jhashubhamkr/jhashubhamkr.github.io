@@ -4,11 +4,12 @@
   const main = document.getElementById('mainContainer');
   const sections = [...main.querySelectorAll('.page-section')];
   const menu = [...document.querySelectorAll('[data-section]')];
+  const menuViewport = document.querySelector('.menu-container');
   const previous = document.querySelector('.up-arrow');
   const next = document.querySelector('.down-arrow');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const behavior = () => reducedMotion.matches ? 'instant' : 'smooth';
-  let activeIndex = 0;
+  let activeIndex = -1;
   let scrollFrame = 0;
 
   // Reuse the desktop social links as a compact, non-modal drawer below 1100px.
@@ -57,7 +58,24 @@
   });
   setSocialOpen(false);
 
+  function revealActiveNav({ instant = false } = {}) {
+    if (!compactNavigation.matches || activeIndex < 0) return;
+    const link = menu.find(item => item.dataset.section === sections[activeIndex].id);
+    const viewport = menuViewport.getBoundingClientRect();
+    const item = link.getBoundingClientRect();
+    const inset = 12;
+    let adjustment = 0;
+    if (item.left < viewport.left + inset) adjustment = item.left - viewport.left - inset;
+    else if (item.right > viewport.right - inset) adjustment = item.right - viewport.right + inset;
+    if (Math.abs(adjustment) < 1) return;
+    // Scroll only the menu, so revealing its active item cannot move the page.
+    const maximum = menuViewport.scrollWidth - menuViewport.clientWidth;
+    const left = Math.max(0, Math.min(maximum, menuViewport.scrollLeft + adjustment));
+    menuViewport.scrollTo({ left, behavior: instant ? 'instant' : behavior() });
+  }
+
   function setActive(index) {
+    const changed = activeIndex !== index;
     activeIndex = index;
     menu.forEach(link => {
       const active = link.dataset.section === sections[index].id;
@@ -67,6 +85,7 @@
     });
     previous.disabled = index === 0;
     next.disabled = index === sections.length - 1;
+    if (changed) revealActiveNav();
   }
 
   function updateActive() {
@@ -233,12 +252,15 @@
     galleries.forEach(gallery => gallery.update());
     placeDialog();
     updateActive();
+    revealActiveNav({ instant: true });
   });
   resize.observe(main);
+  resize.observe(menuViewport);
   sections.forEach(section => resize.observe(section));
   galleries.forEach(gallery => gallery.update());
   navigate(location.hash.slice(1) || 'home', { record: false, instant: true });
   document.fonts.ready.then(() => {
     if (location.hash) navigate(location.hash.slice(1), { record: false, instant: true });
+    revealActiveNav({ instant: true });
   });
 })();
