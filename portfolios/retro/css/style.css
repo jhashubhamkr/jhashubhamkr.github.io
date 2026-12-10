@@ -260,7 +260,7 @@ main:focus { outline: none; }
 .image-card .details { position: absolute; inset: auto 0 0; padding: 38px 18px 18px; color: white; background: linear-gradient(transparent, rgba(0,0,0,.9)); }
 .image-card .heading { display: block; font: 600 1.25rem/1.4 'Roboto Mono', monospace; margin: 0 0 6px; letter-spacing: 0; }
 .image-card .sub-heading { font-size: .875rem; line-height: 1.6; }
-.has-description .details { background: linear-gradient(transparent, rgba(0,0,0,.82) 25%, rgba(0,0,0,.94)); }
+.has-description .details { text-shadow: 0 1px 3px rgba(0,0,0,.65); }
 .project-description { display: grid; grid-template-rows: 0fr; opacity: 0; transform: translateY(14px); transition: grid-template-rows .4s cubic-bezier(.2,.65,.3,1), opacity .3s ease, transform .4s ease; }
 .project-description > div { min-height: 0; overflow: hidden; }
 .project-description p { margin: 12px 0 0; font-size: .875rem; line-height: 1.65; }
@@ -395,6 +395,8 @@ main:focus { outline: none; }
   .image-cards-container { gap: 16px; }
   .image-card { flex-basis: 90%; }
   .projects .image-card, .experience .image-card { flex-basis: 94%; aspect-ratio: 1.1; }
+  .has-description .experience-art { justify-content: flex-start; padding: 12px 20px 0; }
+  .has-description .experience-client { display: none; }
   .image-card .details { padding: 32px 14px 16px; }
   .image-card .heading { font-size: 1.1rem; }
   .image-card .sub-heading { font-size: .875rem; }

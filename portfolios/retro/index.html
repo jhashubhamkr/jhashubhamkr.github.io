@@ -164,25 +164,31 @@
           <p class="heading-top">My</p>
           <h2 class="heading" id="experience-heading"><span>Experience</span></h2>
           <div class="image-cards-container" tabindex="0" role="region" aria-label="experience gallery">
-            <div class="image-card">
+            <div class="image-card has-description" tabindex="0" role="group" aria-labelledby="jpmc-card-title" aria-describedby="jpmc-card-description">
               <div class="experience-art" aria-hidden="true">
                 <span class="experience-employer">Accenture</span>
                 <span class="experience-client">JPMC</span>
               </div>
               <div class="details">
-                <h3 class="heading">JPMC via Accenture</h3>
+                <h3 class="heading" id="jpmc-card-title">JPMC via Accenture</h3>
                 <div class="sub-heading">Backend Development<span class="experience-dates">Oct 2024–Present</span></div>
+                <div class="project-description">
+                  <div><p id="jpmc-card-description">Java/Spring Boot services with Kafka and resilient integrations.</p></div>
+                </div>
               </div>
             </div>
-            <div class="image-card">
+            <div class="image-card has-description" tabindex="0" role="group" aria-labelledby="usbank-card-title" aria-describedby="usbank-card-description">
               <img src="./images/US_bank_corp.jpg" alt="US Bank" loading="lazy" decoding="async">
               <div class="details">
-                <div class="heading">
+                <h3 class="heading" id="usbank-card-title">
                   US Bank via TCS
-                </div>
+                </h3>
                 <div class="sub-heading">
                   Java Developer · 2021–2024
                   <!-- Java, SpringBoot, Microservice, RestAPIs -->
+                </div>
+                <div class="project-description">
+                  <div><p id="usbank-card-description">Java microservices and REST/GraphQL APIs with optimised data access.</p></div>
                 </div>
               </div>
             </div>
