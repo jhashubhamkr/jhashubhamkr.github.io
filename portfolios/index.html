@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#111315">
+    <meta name="description" content="Two ways to explore Shubham Jha’s work. Choose the playful Retro portfolio or the refined, modern Onyx design.">
+    <meta property="og:title" content="Choose your view — Shubham Jha">
+    <meta property="og:description" content="Same developer. Two different moods. Explore the Retro and Onyx portfolios.">
+    <meta property="og:type" content="website">
+    <title>Choose your view — Shubham Jha</title>
+    <link rel="icon" href="./onyx/assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./chooser.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#designs">Skip to portfolio designs</a>
+    <header class="site-header container">
+      <a class="brand" href="./" aria-label="Shubham Jha — portfolio collection"><span class="brand-mark" aria-hidden="true">sj<span>.</span></span><span>Shubham Jha</span></a>
+      <a class="contact-link" href="mailto:sj.html@gmail.com">Get in touch</a>
+    </header>
+    <main class="container">
+      <div class="intro">
+        <p class="eyebrow">Choose your view</p>
+        <h1>Same developer.<br><em>Two different moods.</em></h1>
+        <p class="intro-copy">My experience and work, through two different design perspectives.<br class="desktop-break"> Pick a style and take a look around.</p>
+      </div>
+      <div class="design-grid" id="designs" tabindex="-1" aria-label="Portfolio designs">
+        <a class="design-card retro-card" href="./retro/" aria-labelledby="retro-name retro-action" aria-describedby="retro-description">
+          <div class="preview"><img src="./assets/retro-preview.jpg" width="1280" height="800" alt="Retro portfolio preview with a warm background, bold Web Developer headline, mint buttons, and a side navigation" decoding="async" fetchpriority="high"></div>
+          <div class="card-content">
+            <div class="card-heading"><h2 id="retro-name">Retro</h2><span class="design-label">Warm &amp; playful</span></div>
+            <p id="retro-description">Bold typography, mint accents, and a little old-school character. An animated take on the personal portfolio.</p>
+            <span class="explore" id="retro-action">Explore Retro</span>
+          </div>
+        </a>
+        <a class="design-card onyx-card" href="./onyx/" aria-labelledby="onyx-name onyx-action" aria-describedby="onyx-description">
+          <div class="preview"><img src="./assets/onyx-preview.jpg" width="1280" height="800" alt="Onyx portfolio preview with a dark graphite background, elegant typography, copper accents, and an arched portrait" decoding="async"></div>
+          <div class="card-content">
+            <div class="card-heading"><h2 id="onyx-name">Onyx</h2><span class="design-label">Calm &amp; modern</span></div>
+            <p id="onyx-description">A quieter look, with clean layouts, thoughtful details, and subtle motion. Make it yours with dark and light themes.</p>
+            <span class="explore" id="onyx-action">Explore Onyx</span>
+          </div>
+        </a>
+      </div>
+    </main>
+    <footer class="site-footer container"><span>Shubham Jha</span><p>Backend engineering. Full-stack perspective.</p></footer>
+  </body>
+</html>
